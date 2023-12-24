@@ -1,5 +1,6 @@
-#+title naming conventions for this project
-#+startup: showall
+#+title: naming conventions for this project
+#+author: Benjamin Reinicke
+#+STARTUP: showall
 
 * General
 Please be aware to always adhear to the naming convention. This means that we have a clearly defined standard how everything is named. This is necessary to simplify the communications. Code will automatically rejected once the naming conventions were not adheared to.
@@ -7,10 +8,12 @@ Please be aware to always adhear to the naming convention. This means that we ha
 ** User
 There are currently 2 kinds of users *Administrators* and *End Users*. They differ greatly in the permissions they receive and how they are treated. This amount of category can change within the development of this project.
 
-| type          | convention | task/purpose | permission  |
-| ------------- | ---------- | ------------ | ----------- |
-| Administrator |            |              |             |
-| User          |            |              |             |
+| type          | convention                          | example    | task/purpose                | permission           |
+| User          | - 2 first letters of the first name | mamust     | - regular app access        | - no sudo permission |
+|               | - 4 first letters of the last name  |            | - regular work processes    |                      |
+|               | - always lower caps                 |            |                             |                      |
+| Administrator | - same as *User*                    | adm-mamust | - administrative app access | - sudo permission    |
+|               | - *adm-* before the username        |            | - regular work processes    |                      |
 
 ** Group
 

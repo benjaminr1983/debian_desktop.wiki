@@ -1,1 +1,9 @@
-Welcome to the debian_desktop wiki!
+#+title: Start Page for this Wiki
+#+author: Benjamin Reinicke
+#+STARTUP: showall
+* General
+This wiki provides documentation what this projects tries to achieve. Additionally it describes the conditions that need to be adhered to.
+
+* Guidelines
+
+* Goals
