@@ -1,0 +1,25 @@
+#+title naming conventions for this project
+#+startup: showall
+
+* General
+Please be aware to always adhear to the naming convention. This means that we have a clearly defined standard how everything is named. This is necessary to simplify the communications. Code will automatically rejected once the naming conventions were not adheared to.
+
+** User
+There are currently 2 kinds of users *Administrators* and *End Users*. They differ greatly in the permissions they receive and how they are treated. This amount of category can change within the development of this project.
+
+| type          | convention | task/purpose | permission  |
+| ------------- | ---------- | ------------ | ----------- |
+| Administrator |            |              |             |
+| User          |            |              |             |
+
+** Group
+
+* Scripting
+
+** Variable
+
+** Constant
+
+** Array
+
+** function
